@@ -9,7 +9,7 @@
     这样最终在世界中仍然是水平贴地的蓝色区域。 -->
     <link name="blue_outer_area_link">
       <!-- 稍微高出地面，避免和地面重合闪烁 -->
-      <pose>0.07 0.006 0.05 -1.5708 0 0</pose>
+      <pose>0.066 0.006 0.066 -1.5708 0 0</pose>
 
       <visual name="blue_outer_area_visual">
         <geometry>
@@ -29,7 +29,26 @@
         </material>
       </visual>
     </link>
+    <!-- 地面颜色小圆盘：盖住中间，形成圆环效果 -->
+    <link name="ground_color_inner_mask_link">
+     <pose>0.066 0.010 0.066 -1.5708 0 0</pose>
 
+      <visual name="ground_color_inner_mask_visual">
+       <geometry>
+         <cylinder>
+           <radius>0.075</radius>
+           <length>0.003</length>
+         </cylinder>
+       </geometry>
+
+        <material>
+          <ambient>0.8 0.8 0.8 1</ambient>
+          <diffuse>0.8 0.8 0.8 1</diffuse>
+          <specular>0.8 0.8 0.8 1</specular>
+        </material>
+      </visual>
+    </link>
+    
     <link name="link">
       <collision name="collision">
         <geometry>
