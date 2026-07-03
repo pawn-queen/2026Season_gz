@@ -252,28 +252,6 @@
         ******************************************************************
       -->
       <pose>4.5 0 0 0 0 0</pose> <!-- 世界坐标: X=34.5m, Y=0, Z=0 符合规则-->
-       
-       <model name='blue_floor_child'>
-          <static>true</static>
-          <!-- 相对于 target_area 中心的位置：略高于地面，避免和 ground_plane 重叠闪烁 -->
-          <pose>0 0 0.012 0 0 0</pose>
-             <link name='link'>
-                 <visual name='blue_floor_visual'>
-                  <geometry>
-                    <plane>
-                       <normal>0 0 1</normal>
-                       <size>5.0 8.0</size>
-                    </plane>
-              </geometry>
-
-            <material>
-               <ambient>0 0 1 1</ambient>
-              <diffuse>0 0 1 1</diffuse>
-              <specular>0 0 0 1</specular>
-             </material>
-          </visual>
-       </link>
-     </model>
 
       <include>
         <uri>model://cylinder_large</uri>
